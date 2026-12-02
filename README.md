@@ -1,2 +1,3 @@
-# ML-projects
-my ML projects
+# Machine Learning
+
+My machine learning projects.
